@@ -1,0 +1,11 @@
+patient_id,age,sex,admission_date,discharge_date,primary_diagnosis,comorbidity_score,length_of_stay,prior_admissions_6m,medication_count,discharge_disposition,followup_scheduled,readmitted_30d
+P001,67,F,2024-01-05,2024-01-10,I10,3,5,1,8,Home,1,0
+P002,72,M,2024-01-08,2024-01-15,E11,5,7,2,11,Rehab,0,1
+P003,58,F,2024-01-12,2024-01-14,I50,4,2,0,6,Home,1,0
+P004,81,M,2024-01-15,2024-01-22,J44,6,7,3,14,SNF,0,1
+P005,45,F,2024-01-18,2024-01-20,F32,1,2,0,3,Home,1,0
+P006,69,M,2024-01-20,2024-01-28,I25,5,8,2,12,Rehab,1,1
+P007,76,F,2024-01-22,2024-01-29,N18,7,7,4,15,SNF,0,1
+P008,52,M,2024-01-25,2024-01-27,E78,2,2,1,5,Home,1,0
+P009,63,F,2024-01-27,2024-02-02,I10,3,6,1,9,Home,1,0
+P010,88,M,2024-01-29,2024-02-05,I50,8,7,5,18,SNF,0,1
